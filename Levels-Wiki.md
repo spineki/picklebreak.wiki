@@ -37,7 +37,7 @@ The Level is a dictionary in the levels.json. Here's an example
                 "data": "Level 0: The Basics."
             }
         ]
-    }
+    },
 
 We need to fill:       
 -__"id"__ akka the level name  
