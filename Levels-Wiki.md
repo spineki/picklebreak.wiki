@@ -40,7 +40,7 @@ The Level is a dictionary in the levels.json. Here's an example
     },
 
 We need to fill:       
--__"id"__ akka the level name  
+-__"id"__ aka the level name  
 
 -__"next"__: id of the next level  
 
