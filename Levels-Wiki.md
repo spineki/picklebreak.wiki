@@ -1,7 +1,3 @@
-# Launch the game
-
-run picklebreak.py with python (E.G: type __python picklebreak.py__ in your terminal)
-
 ## Create a new level
 ### Init a level
 - In the level_manager.py file (src.core.libs.level_manager.py), use the [write_level](src/core/libs/level_manager.py) function
