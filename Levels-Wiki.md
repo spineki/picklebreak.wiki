@@ -1,6 +1,6 @@
 ## Create a new level
 ### Init a level
-- In the level_manager.py file (src.core.libs.level_manager.py), use the [write_level](src/core/libs/level_manager.py) function
+- In the level_manager.py file `src/core/libs/level_manager.py`, use the [write_level](src/core/libs/level_manager.py) function
 - The function takes 2 arguments:
     * level: (default None). the number of the level that need to be created.\
     If no number is given, a new level is create before every level, that are incremented by one level.  
@@ -37,7 +37,7 @@ The Level is a dictionary in the levels.json. Here's an example
                 "data": "Level 0: The Basics."
             }
         ]
-    },
+    }
 
 We need to fill:       
 -__"id"__ akka the level name  
