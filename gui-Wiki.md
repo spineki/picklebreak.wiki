@@ -1,4 +1,3 @@
-# Welcome to the picklebreak Wiki
 ## This section concern the gui part
 
 ### _How to use the picklebreak gui ?_
